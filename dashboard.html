@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوحة تحكم Forsa</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script src="dashboard.js" defer></script>
+</head>
+<body>
+    <div class="dashboard">
+        <aside class="sidebar">
+            <h2>لوحة التحكم</h2>
+            <nav>
+                <ul>
+                    <li><a href="#hero-edit" class="active">الصفحة الرئيسية</a></li>
+                    <li><a href="#problem-edit">المشاكل</a></li>
+                    <li><a href="#solutions-edit">الحلول</a></li>
+                    <li><a href="#social-proof-edit">الإثباتات</a></li>
+                    <li><a href="#cta-edit">الدعوة للعمل</a></li>
+                    <li><a href="#theme-edit">الألوان والثيم</a></li>
+                </ul>
+            </nav>
+            <button id="save-changes">حفظ التغييرات</button>
+            <button id="preview">معاينة مباشرة</button>
+        </aside>
+        <main class="main-content">
+            <div id="hero-edit" class="edit-section active">
+                <h3>تحرير الصفحة الرئيسية</h3>
+                <label>العنوان الرئيسي:</label>
+                <input type="text" id="hero-title" value="Forsa — شريكك في نمو التجارة الإلكترونية">
+                <label>الوصف الفرعي:</label>
+                <textarea id="hero-subtitle">نساعدك على بدء عملك، إدارة إعلاناتك، وزيادة مبيعاتك باستراتيجيات مثبتة.</textarea>
+                <label>رابط الصورة:</label>
+                <input type="url" id="hero-image" value="https://via.placeholder.com/600x400?text=E-commerce+Growth">
+            </div>
+            <div id="problem-edit" class="edit-section">
+                <h3>تحرير قسم المشاكل</h3>
+                <label>عنوان القسم:</label>
+                <input type="text" id="problem-title" value="المشاكل التي نواجهها في التجارة الإلكترونية">
+                <!-- Add more fields for pain points -->
+            </div>
+            <div id="solutions-edit" class="edit-section">
+                <h3>تحرير قسم الحلول</h3>
+                <label>عنوان القسم:</label>
+                <input type="text" id="solutions-title" value="حلول شاملة لعملك">
+                <!-- Add fields for service cards -->
+                <div id="service-cards">
+                    <!-- Dynamic service cards will be added here -->
+                </div>
+                <button id="add-service">إضافة خدمة جديدة</button>
+            </div>
+            <div id="social-proof-edit" class="edit-section">
+                <h3>تحرير قسم الإثباتات</h3>
+                <label>عنوان القسم:</label>
+                <input type="text" id="social-proof-title" value="إثباتات نجاحنا">
+                <!-- Add fields for testimonials, stats, logos -->
+            </div>
+            <div id="cta-edit" class="edit-section">
+                <h3>تحرير الدعوة النهائية للعمل</h3>
+                <label>النص الختامي:</label>
+                <textarea id="cta-text">جاهز لنمو عملك في التجارة الإلكترونية؟ نحن هنا لإنشاء نتائج حقيقية لك.</textarea>
+            </div>
+            <div id="theme-edit" class="edit-section">
+                <h3>تحرير الألوان والثيم</h3>
+                <label>لون أساسي:</label>
+                <input type="color" id="primary-color" value="#6a0dad">
+                <label>لون ثانوي:</label>
+                <input type="color" id="secondary-color" value="#000000">
+                <label>لون خلفية:</label>
+                <input type="color" id="background-color" value="#ffffff">
+            </div>
+        </main>
+        <div class="preview-pane">
+            <h3>معاينة مباشرة</h3>
+            <iframe id="live-preview" src="index.html" width="100%" height="600px"></iframe>
+        </div>
+    </div>
+</body>
+</html>
